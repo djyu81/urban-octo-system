@@ -2,7 +2,7 @@
 
 An interactive space-survival supply store inspired by *Project Hail Mary* and *The Martian*. Players start with a **20,000,000,000 credit** budget and must pack essential mission gear, spacecraft, and supplies for deep-space survival.
 
-🔗 **Live Website:** [Play Galactic Supply Depot](index.html)
+**Live Website:** [Play Galactic Supply Depot](index.html)
 
 ---
 
