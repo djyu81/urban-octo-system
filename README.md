@@ -1,0 +1,31 @@
+# Galactic Supply Depot
+
+An interactive space-survival supply store inspired by *Project Hail Mary* and *The Martian*. Players start with a **20,000,000,000 credit** budget and must pack essential mission gear, spacecraft, and supplies for deep-space survival.
+
+🔗 **Live Website:** [Play Galactic Supply Depot](https://github.io)
+
+---
+
+##  Features
+- **Mission Briefing Title Screen:** Introduces the mission before entering the supply depot.
+- **20 Billion Credit Budget System:** Real-time wallet tracking with automatic comma formatting (`toLocaleString()`).
+- **Buy & Sell Ownership Logic:** Tracks owned gear in a JavaScript array so players can only sell items they have actually purchased.
+- **Separate Cargo Bay Manifest:** Dedicated inventory screen showing currently packed gear, plus a **Sell All** reset button.
+- **Sci-Fi Terminal Styling:** Custom dark-space theme with monospace typography and smooth button hover animations.
+
+---
+
+##  Built With
+- **HTML5** – Multi-screen page structure (`#title-screen`, `#store-screen`, `#inventory-screen`)
+- **CSS3** – Custom dark space palette, Flexbox layout, and `:hover` transitions
+- **JavaScript (Vanilla)** – Budget math, array inventory management, and dynamic DOM updates
+
+---
+
+##  How to Run Locally
+1. Clone or download this repository.
+2. Open `index.html` in any modern web browser (Chrome, Firefox, Safari, Edge).
+
+---
+
+*Built for Hack Club's Tickets YSWS. Unofficial fan parody project—not affiliated with NASA, the Petrova Taskforce, or Andy Weir.*
