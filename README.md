@@ -28,4 +28,7 @@ An interactive space-survival supply store inspired by *Project Hail Mary* and *
 
 ---
 
+## AI usage
+Since it was my first time doing something like this, I used AI to learn HDML5, CSS3, and Javascript. Even if i am not fluent I learned alot from this project.
+
 *Built for Hack Club's Tickets YSWS. Unofficial fan parody project—not affiliated with NASA, the Petrova Taskforce, or Andy Weir.*
